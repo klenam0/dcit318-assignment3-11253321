@@ -1,0 +1,15 @@
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\bin\Debug\net9.0\SchoolGradingApp.exe
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\bin\Debug\net9.0\SchoolGradingApp.deps.json
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\bin\Debug\net9.0\SchoolGradingApp.runtimeconfig.json
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\bin\Debug\net9.0\SchoolGradingApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\bin\Debug\net9.0\SchoolGradingApp.pdb
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.AssemblyInfoInputs.cache
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.AssemblyInfo.cs
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.sourcelink.json
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\refint\SchoolGradingApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.pdb
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\SchoolGradingApp.genruntimeconfig.cache
+C:\Users\Dell\dcit318-assignment3-11253321\SchoolGradingApp\obj\Debug\net9.0\ref\SchoolGradingApp.dll
