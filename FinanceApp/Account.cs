@@ -1,0 +1,23 @@
+using System;
+
+namespace FinanceApp
+{
+    public class Account
+    {
+        public string AccountNumber { get; }
+        public decimal Balance { get; protected set; }
+
+        public Account(string accountNumber, decimal initialBalance)
+        {
+            AccountNumber = accountNumber;
+            Balance = initialBalance;
+        }
+
+        // default behavior: deduct amount
+        public virtual void ApplyTransaction(Transaction transaction)
+        {
+            Balance -= transaction.Amount;
+            Console.WriteLine($"Applied {transaction.Amount:C} to account {AccountNumber}. Balance now {Balance:C}");
+        }
+    }
+}
