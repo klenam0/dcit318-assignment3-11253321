@@ -1,0 +1,15 @@
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\bin\Debug\net9.0\HealthcareApp.exe
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\bin\Debug\net9.0\HealthcareApp.deps.json
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\bin\Debug\net9.0\HealthcareApp.runtimeconfig.json
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\bin\Debug\net9.0\HealthcareApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\bin\Debug\net9.0\HealthcareApp.pdb
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.AssemblyInfoInputs.cache
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.AssemblyInfo.cs
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.sourcelink.json
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\refint\HealthcareApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.pdb
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\HealthcareApp.genruntimeconfig.cache
+C:\Users\Dell\dcit318-assignment3-11253321\HealthcareApp\obj\Debug\net9.0\ref\HealthcareApp.dll
