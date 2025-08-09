@@ -1,0 +1,15 @@
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\bin\Debug\net9.0\InventoryApp.exe
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\bin\Debug\net9.0\InventoryApp.deps.json
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\bin\Debug\net9.0\InventoryApp.runtimeconfig.json
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\bin\Debug\net9.0\InventoryApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\bin\Debug\net9.0\InventoryApp.pdb
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.AssemblyInfoInputs.cache
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.AssemblyInfo.cs
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.sourcelink.json
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\refint\InventoryApp.dll
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.pdb
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\InventoryApp.genruntimeconfig.cache
+C:\Users\Dell\dcit318-assignment3-11253321\InventoryApp\obj\Debug\net9.0\ref\InventoryApp.dll
